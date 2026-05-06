@@ -134,6 +134,98 @@ header nav{
     border-radius: 5px;
 }
 
+
+
+
+/* تنسيق قسم التعليم بالكامل */
+.education-section {
+    margin-top: 40px;
+    padding-left: 4%;
+    width: 100%; /* تأكدي إنه واخد عرض الصفحة كاملة */
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start; /* ده اللي هيجيب السكشن كله شمال */
+    text-align: left; /* ضمان محاذاة النص */
+}
+
+.section-title {
+    font-size: 1.8rem;
+    font-weight: bold;
+    color: #fff; /* اللون الأساسي أبيض */
+    margin-bottom: 20px;
+    border-left: 5px solid #e956c5; 
+    padding-left: 15px;
+    text-transform: uppercase;
+    align-self: flex-start; /* تأكيد إضافي للمحاذاة لليسار */
+}
+.section-title span {
+    color: #e956c5;
+}
+
+
+.education-card {
+    width: 100%; 
+    max-width: 800px; 
+    background: rgba(255, 255, 255, 0.05); 
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    padding: 20px;
+    border-radius: 12px;
+    transition: transform 0.3s ease, border-color 0.3s ease;
+    box-sizing: border-box; 
+}
+.education-card:hover {
+    border-color: #e956c5; 
+    transform: translateY(-5px);
+}
+
+
+.card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 10px;
+}
+
+.degree {
+    color: #e956c5;
+    font-size: 1.2rem;
+    margin: 0;
+}
+
+.date-tag {
+    background: rgba(233, 86, 197, 0.1);
+    color: #e956c5 ;
+    padding: 5px 12px;
+    border-radius: 20px;
+    font-size: 0.85rem;
+    border: 1px solid rgba(255, 0, 255, 0.3);
+}
+
+.university {
+    color: #ccc;
+    margin-bottom: 15px;
+    font-style: italic;
+}
+
+.card-details p {
+    color: #aaa;
+    font-size: 0.95rem;
+    margin: 5px 0;
+}
+
+.card-details strong {
+    color: #fff; /* عشان العناوين الجانبية تبرز */
+}
+
+/* للموبايل: نخلي التاريخ ينزل تحت العنوان */
+@media (max-width: 600px) {
+    .card-header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+    }
+}
+
 /* ================= SECTIONS ================= */
 .sec-padding{
    padding: 80px 0;
